@@ -1,0 +1,49 @@
+{
+  "config": {
+    "experiment_id": "p1_context_age_v1",
+    "split_seeds": [
+      0
+    ],
+    "outer_folds": 5,
+    "inner_seed": 2718,
+    "inner_fraction": 0.2,
+    "model_seed": 1042,
+    "iterations": 2500,
+    "patience": 150,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "device": "GPU",
+    "variants": [
+      "control",
+      "stable_peers"
+    ],
+    "smoothing": 30.0,
+    "historical_blend_weight": 0.05,
+    "decision": {
+      "primary_metric": "pooled_roc_auc",
+      "exploration": "Complete all five folds; positive paired pooled delta advances to seeds 2029 and 2027; no early rejection from two folds.",
+      "promotion": "No promotion from split 0 alone. Require positive pooled delta on all three splits and positive paired 95% AUC interval on split 0; repeat identical GPU fits for a very small effect. Historical blends are diagnostic only; full recipe comparison required before replacement."
+    }
+  },
+  "environment": {
+    "python": "3.11.9",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "catboost": "1.2.10",
+      "joblib": "1.6.0"
+    }
+  },
+  "train_sha256": "b8dd5a61771d8eb2821972c1b7d3f2f747cc66471f4d34153036d2d9c458ecf1",
+  "sources": {
+    "scripts\\run_experiment.py": "0f1fed953615f3db6be360a35b7b17656736372de689d97e796e8b6a87b2ae4c",
+    "src\\homecredit_v8\\__init__.py": "ab772b5749b9d7374a9cca1327f2149abb6e142f49cc772b7abdc1a530fb8d86",
+    "src\\homecredit_v8\\artifacts.py": "c04d2dc561aae26b2f4bbb11909bf66fc93a8efca8af12a9e9f18eb518417a9a",
+    "src\\homecredit_v8\\evaluation.py": "eac0cbb8535c18ca0b74010de64e4845d2b2b1539cf194d98cedffe1a7183a8a",
+    "src\\homecredit_v8\\features.py": "e6d439f266199e660fdeab2d3b1ccaaca5020dd2bad70198d77e29ca5b2726ca",
+    "src\\homecredit_v8\\training.py": "c4a39222f37cafa2eb64f7ec07e4a14f0bde49cf6d1724d9aa81eae0c615a875"
+  },
+  "test_features_used": false
+}

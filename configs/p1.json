@@ -1,0 +1,21 @@
+{
+  "experiment_id": "p1_context_age_v1",
+  "split_seeds": [0],
+  "outer_folds": 5,
+  "inner_seed": 2718,
+  "inner_fraction": 0.2,
+  "model_seed": 1042,
+  "iterations": 2500,
+  "patience": 150,
+  "learning_rate": 0.05,
+  "depth": 6,
+  "device": "GPU",
+  "variants": ["control", "stable_peers"],
+  "smoothing": 30.0,
+  "historical_blend_weight": 0.05,
+  "decision": {
+    "primary_metric": "pooled_roc_auc",
+    "exploration": "Complete all five folds; positive paired pooled delta advances to seeds 2029 and 2027; no early rejection from two folds.",
+    "promotion": "No promotion from split 0 alone. Require positive pooled delta on all three splits and positive paired 95% AUC interval on split 0; repeat identical GPU fits for a very small effect. Historical blends are diagnostic only; full recipe comparison required before replacement."
+  }
+}

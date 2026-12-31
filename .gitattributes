@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# Keep byte-level replay and source-provenance hashes stable across Git checkouts.
+/requirements.txt -text whitespace=cr-at-eol
+/baseline/** -text whitespace=cr-at-eol
+/scripts/** -text whitespace=cr-at-eol
+/src/** -text whitespace=cr-at-eol
+/baseline/source/reproduction_pipeline.py whitespace=cr-at-eol,-blank-at-eof

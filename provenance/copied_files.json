@@ -1,0 +1,472 @@
+{
+  "created_date": "2026-11-15",
+  "excluded_directory_names": [
+    ".cursor",
+    ".ipynb_checkpoints",
+    ".venv",
+    "__pycache__"
+  ],
+  "files": {
+    "input/sample_submission.csv": {
+      "bytes": 676518,
+      "sha256": "6e5ad587b7c0b3d9fa39c90ce03e161ff5ef292193e117a6a02b11075dffe7db"
+    },
+    "input/test.csv": {
+      "bytes": 15818118,
+      "sha256": "dfb7aeb96e5af3d8616acaaba6b23cec8680845cfd525f7c08de15c6d2d42c65"
+    },
+    "input/train.csv": {
+      "bytes": 44260698,
+      "sha256": "b8dd5a61771d8eb2821972c1b7d3f2f747cc66471f4d34153036d2d9c458ecf1"
+    },
+    "baseline/base_prediction.csv": {
+      "bytes": 1729260,
+      "sha256": "dcecfd1f58c06dca0c301803fa5232d83584a658fde8ab02da120d71783a41eb"
+    },
+    "baseline/package_manifest.json": {
+      "bytes": 3667,
+      "sha256": "3c8fd196ad75e08448d7f43b50ad9eba14f54e73e9b9eee7d59c99a357c38c3f"
+    },
+    "baseline/README.md": {
+      "bytes": 3088,
+      "sha256": "aaf766ed83ea083125fa3a92775ed33c74a3661393ffd77e51adf09e9388e22f"
+    },
+    "baseline/recipe.json": {
+      "bytes": 130245,
+      "sha256": "329bc6aca1d61dce71b3ecec43c58ad09b0c6c00a4bad49cb96ad9897b34c456"
+    },
+    "baseline/reproduce.py": {
+      "bytes": 5824,
+      "sha256": "a36d397ad979b4db7069a03dac9b54cb500fe75926b3a6078c2c7fd9616a7ca7"
+    },
+    "baseline/requirements.txt": {
+      "bytes": 115,
+      "sha256": "974f38b217f5a4a703b4ce9d37a7350604bd84e29cb4e65a7fb19a55117d2861"
+    },
+    "baseline/submission.csv": {
+      "bytes": 1728889,
+      "sha256": "5c965e67e5f9b8d057dd5300a7369ea40146c35139d10bcef4d1f6b18ec45328"
+    },
+    "baseline/evidence/context_campaign_config.json": {
+      "bytes": 2372,
+      "sha256": "5b4f294e2b673fffef1a8ce9004c08fc739e0125e9e271bb8523fdd367780860"
+    },
+    "baseline/evidence/context_final_report.json": {
+      "bytes": 1568,
+      "sha256": "13bd682d0f3d26c35b90fb66dfea3613d62c4867e16809619c09b928d245c3e6"
+    },
+    "baseline/evidence/historical_category_alignment_review.md": {
+      "bytes": 3035,
+      "sha256": "afa085b45ca872aa2c3c619306af1796503f7b96e77cefbcf60d0d2203ade6a8"
+    },
+    "baseline/evidence/historical_code_provenance.md": {
+      "bytes": 2025,
+      "sha256": "1dd51733d8d0136796dbf899d25491dc2d2e9640e78da172e15b37fa12395705"
+    },
+    "baseline/evidence/historical_research.md": {
+      "bytes": 5462,
+      "sha256": "94a4b8901ddad8eda9c471ff0f455d870840da5fc09c68aa3c3fa2956dc29018"
+    },
+    "baseline/evidence/three_seeds_replay_verification.json": {
+      "bytes": 242,
+      "sha256": "151dc8c41ee488e1c860e34fe1c7fa1d674caf691e67cc3b45a986b9b8e2595c"
+    },
+    "baseline/evidence/three_seeds_result.json": {
+      "bytes": 2871,
+      "sha256": "8335f5cfb4e7cef7819db32fe6115dc3d5fef6f2fa27a33bf03331a0a132fadd"
+    },
+    "baseline/models/age0_fold1.cbm": {
+      "bytes": 21066104,
+      "sha256": "c2c18dcc0d2a60361b8fd91edb90df0eae72e14e217b5e35f0f2c70f93145785"
+    },
+    "baseline/models/age0_fold2.cbm": {
+      "bytes": 26251244,
+      "sha256": "bb8581882df3539dc9e90f4463d0221c79b40d77580e40bde7ae988aa5ead4e4"
+    },
+    "baseline/models/age0_fold3.cbm": {
+      "bytes": 34603552,
+      "sha256": "e5c67cecdbbabc7f3ad8f50cb4498c9fd65e2af040c8319e1c7cab6675eb4966"
+    },
+    "baseline/models/age0_fold4.cbm": {
+      "bytes": 22121412,
+      "sha256": "0be957f485c1eb4c644109c50bec3887436e4daec87437cfb2f6b22587cbe74f"
+    },
+    "baseline/models/age0_fold5.cbm": {
+      "bytes": 21959660,
+      "sha256": "f91d10ccada1f7415b186b9aee17200440e8e9fc3a6d65ee3ef912b2879a513b"
+    },
+    "baseline/models/age1_fold1.cbm": {
+      "bytes": 13822212,
+      "sha256": "60029fd63edb1b18da4cf0cd6274ba91ef423a42bee48d38662df7c2ddeb5b4a"
+    },
+    "baseline/models/age1_fold2.cbm": {
+      "bytes": 29346904,
+      "sha256": "e72b01a3eb6f09d3ea1e9885529ab69d6478275d1421fe6db71c1b94cb07ea7a"
+    },
+    "baseline/models/age1_fold3.cbm": {
+      "bytes": 27866432,
+      "sha256": "a41e86fa064554099245c3e4c0b9babd5de69aac34cc63c7f3eda2ce0879eaa4"
+    },
+    "baseline/models/age1_fold4.cbm": {
+      "bytes": 13511760,
+      "sha256": "246fdec3d1e784e0d3411675af87f8b87f0a85d26382f3def6438bf5ddcd6f00"
+    },
+    "baseline/models/age1_fold5.cbm": {
+      "bytes": 16138764,
+      "sha256": "5ca8c7fb2c8c36e608e9fbe4f16f1a0ab9df8fb5c8590b5ea8a65665198ca66f"
+    },
+    "baseline/models/age2_fold1.cbm": {
+      "bytes": 23249572,
+      "sha256": "7a4229113fd80175bbd984b9d48f5fea4c20cd67d579b0f195311c8fb8a0b2a8"
+    },
+    "baseline/models/age2_fold2.cbm": {
+      "bytes": 15721816,
+      "sha256": "8ce217412beb2d5f3f2e0e5252ae7e49a06183388b40268945851b6a725c43b2"
+    },
+    "baseline/models/age2_fold3.cbm": {
+      "bytes": 26279944,
+      "sha256": "1739b61f2145b129c6589445cef2657e64d033539a0a31b9df74cab545b5e8ad"
+    },
+    "baseline/models/age2_fold4.cbm": {
+      "bytes": 32113404,
+      "sha256": "5e1fc7b5ddc9d5c6e4c90533b6e0ffb1018dfc20d67517daf7ea1334986add09"
+    },
+    "baseline/models/age2_fold5.cbm": {
+      "bytes": 11458792,
+      "sha256": "151591d17277f0f7ccd23a1ab7723cd6bc4c3f2c6beaaaec7a83796032de1721"
+    },
+    "baseline/models/context_fold1.cbm": {
+      "bytes": 23556620,
+      "sha256": "703b7fc686417828bd524d8fc29e6b078763e49ddc0df645984b8c47b4511d7f"
+    },
+    "baseline/models/context_fold2.cbm": {
+      "bytes": 34205472,
+      "sha256": "0cba9be4140d0d955dc7ba49f6b2957799b29cc5d3643d26fdfc561a55a0904e"
+    },
+    "baseline/models/context_fold3.cbm": {
+      "bytes": 16117832,
+      "sha256": "edfa73a6c9088fb2adbf3c851327dfaa72507f0aaff278d9afd31169506e24a2"
+    },
+    "baseline/models/context_fold4.cbm": {
+      "bytes": 17430440,
+      "sha256": "5d4ff3175d600fc30ea73d1902a5b959506518291b3ebec32f582cf1b6493c74"
+    },
+    "baseline/models/context_fold5.cbm": {
+      "bytes": 19201184,
+      "sha256": "c9894a9dfb3e229c9d926ad4b9d67bc83eb9baa065ebaaeac0b18662b9621e3c"
+    },
+    "baseline/source/reproduction_pipeline.py": {
+      "bytes": 30368,
+      "sha256": "33641c95a9fce9fe77e6938ea43f3bddce6f1d3a19befee9661a63ca18f542a9"
+    },
+    "baseline/source/screen_payment_product.py": {
+      "bytes": 8246,
+      "sha256": "04717036d9978932646ee4e2556da7b26a993c13b1b1776123ac4bdebd6c5101"
+    },
+    "baseline/source/screen_payment_product_catboost.py": {
+      "bytes": 4230,
+      "sha256": "bce825dda408aa33680a449b23a0eecb01d6dbae9ab36bd97f916d8add327d55"
+    },
+    "baseline/source/screen_product_relative_context.py": {
+      "bytes": 6991,
+      "sha256": "8c947d70bfa4f5c6c08f9b5e344699bc39f79226361db93e6421fe6eac4b04f0"
+    },
+    "baseline/oof/reference_oof_seed0.npz": {
+      "bytes": 6814256,
+      "sha256": "40f9f0e4286c383e755e6f5123b17b3a8c2da200cc8b9be44a0041b8dc1658da"
+    },
+    "baseline/oof/reference_oof_seed2029.npz": {
+      "bytes": 6814493,
+      "sha256": "ff4fe0abbcf61607acd3a91c6f9e66ef51ef7fd6c911d85c0fc9fed22c5fd7ec"
+    },
+    "baseline/oof/reference_oof_seed2027.npz": {
+      "bytes": 6814429,
+      "sha256": "1f3656fc17ae617aa20750b00ee31195a4eff51022d53db1ecac04096d173507"
+    },
+    "references/course_materials/Competition_Guide_AR.md": {
+      "bytes": 21974,
+      "sha256": "1dbcfcbddd3d1d4d5adf11b16ef6818f4409248134085e6ba3f389535db30d22"
+    },
+    "references/course_materials/Competition_Progress_and_Plan.md": {
+      "bytes": 48215,
+      "sha256": "17baf7b75307b96ff516d648578c13188b13521d8564a946a3e1767fed106e28"
+    },
+    "references/course_materials/competition_strategy.md": {
+      "bytes": 6514,
+      "sha256": "67cda635bf27d6c97240bbdcab1e29d07adc3c881cc0a154a6c5a71eb416f0aa"
+    },
+    "references/course_materials/competition_tutorial.md": {
+      "bytes": 4202,
+      "sha256": "0531e2fb0ebb4e99873765a17813b335ffb1f70677988655ce6c0bc61989d525"
+    },
+    "references/course_materials/ENG_Company _A_ Dataset Overview.docx": {
+      "bytes": 787254,
+      "sha256": "9953e825565d5278d2f65082e425be42d9a53b453fe84b35903bd9fc7ca4660b"
+    },
+    "references/course_materials/ENG_Company _A_ Dataset Overview.md": {
+      "bytes": 21086,
+      "sha256": "51e50f7d5656a1cefb3c6622b3cc53cb3222e563aa8f3e01380a108feaf5a433"
+    },
+    "references/course_materials/final_assignment_tutorial.md": {
+      "bytes": 5058,
+      "sha256": "738d86a011c23f663f4769707679ba1c729b3f53f42b35f75cf2ff3cf2afcefd"
+    },
+    "references/course_materials/GCI_Playbook_Competition_and_Final.md": {
+      "bytes": 32662,
+      "sha256": "5023f5e45dc1c807f6eda7df1625323899e58917c74c5b091ee058a7353efc21"
+    },
+    "references/course_materials/GCI_World_Session7_Final_Assignment_Tutorial_20261029.md": {
+      "bytes": 21054,
+      "sha256": "87fb5f87f86795afda0fe44080bf6130499f6f19aa6358f80f340725951c5947"
+    },
+    "references/course_materials/Homework_1_Session_2_Solution.md": {
+      "bytes": 13490,
+      "sha256": "8b10b62aad884973e64e846f61c60767ade9789e6de83a33744a81e39debfd77"
+    },
+    "references/course_materials/Homework_2_Session_3_Solution.md": {
+      "bytes": 13776,
+      "sha256": "ec1323d8ea8e7ebf27e0dbd86929c2cdc835256b21bd58bc43f4aa65a4200977"
+    },
+    "references/course_materials/Homework_3_Session_4_Solution.md": {
+      "bytes": 20645,
+      "sha256": "36867130f933ff46eb5d0a6d25d36c0e19066b8ecdcfe0229b6e610ab669e24a"
+    },
+    "references/course_materials/Homework_4_Session_5_Solution.md": {
+      "bytes": 17391,
+      "sha256": "b2f0dcf175f91de0c313e7c25aa2421b5194961cd93495c34b7d96d81bfe7f49"
+    },
+    "references/course_materials/Homework_5_Session_6_Solution.md": {
+      "bytes": 16073,
+      "sha256": "aadca66fbe33e954c66f007fbe1df80325662c8f18413b4760625884ebec34f7"
+    },
+    "references/course_materials/Homework_6_Session_8_Solution.md": {
+      "bytes": 19123,
+      "sha256": "8c5d3567b6a38912d8a515314f8c655a8dfef1c51102c25b67d2be3af46ec1fd"
+    },
+    "references/course_materials/Lecture_1_Script.md": {
+      "bytes": 106763,
+      "sha256": "8f9917cae190185ec54bf17a8363414820b79e6e1019563292a996bb45c2ecc0"
+    },
+    "references/course_materials/Lecture_2_Script.md": {
+      "bytes": 62593,
+      "sha256": "16e25e75870e31329b13c5d6bb34abcd35e2e012785f2a09a9eef56dea345dc8"
+    },
+    "references/course_materials/Lecture_3_Script.md": {
+      "bytes": 75483,
+      "sha256": "3e563188c7294973b10bdb5dc32438d50afbff1a791949fd85fb8494941db587"
+    },
+    "references/course_materials/Lecture_4_Script.md": {
+      "bytes": 86580,
+      "sha256": "9d6f6d9987bd10720f6b9c589f22b5338d1d79c52801a7b7f5868aef52f6860a"
+    },
+    "references/course_materials/Lecture_5_Script.md": {
+      "bytes": 70649,
+      "sha256": "14bfd73793aa3066db95e6e00aa3c383dea33bd8b6179c0bd0e72790a4fa10f6"
+    },
+    "references/course_materials/Lecture_6_Script.md": {
+      "bytes": 63405,
+      "sha256": "f3503c1963f366d2a415dc98f88f044123483669ff9637c90916667b72afc9e6"
+    },
+    "references/course_materials/Lecture_7_Script.md": {
+      "bytes": 72872,
+      "sha256": "903c6d7dc20532954ff7a7ff0bc7df88c7390dce7c01e7d3f348c8f1defa8a32"
+    },
+    "references/course_materials/Lecture_8_Script.md": {
+      "bytes": 19537,
+      "sha256": "9fe273aaddf4834952d0492163a18711aff5f71a9a90785fee8e7f29b12cd9cc"
+    },
+    "references/course_materials/README.docx": {
+      "bytes": 791212,
+      "sha256": "15328594161bb07cebefa73f643e04539c87a81ff4c2d76093c02f9c67f64aa2"
+    },
+    "references/course_materials/README.md": {
+      "bytes": 19182,
+      "sha256": "aa8e2b96ff7313d0fadec188ffa3f2d1de7a0abd35ec9b8b3e59c6708a6b4330"
+    },
+    "references/previous_chats/HANDOFF_DOC1.md": {
+      "bytes": 8442,
+      "sha256": "d25b34936385e6ee574cd3774d7157f169eb0984f8433494371408f56c7eab03"
+    },
+    "references/previous_chats/HANDOFF_DOC2.md": {
+      "bytes": 8793,
+      "sha256": "d8c30fcb84196af957d15bd7f3410ec0f2a4fe84c3219a62f6cf2b9576a5b9ca"
+    },
+    "references/previous_chats/HANDOFF_DOC3.md": {
+      "bytes": 7102,
+      "sha256": "745efa72f1929fdeb87ab4001efed687c6ceb9664949aadaff44bf03cbb6a07d"
+    },
+    "references/previous_chats/HANDOFF_DOC4.md": {
+      "bytes": 7091,
+      "sha256": "57e991846e9b4db7bb5e64416483b44023ea0bc98fa66b6579c9ed2c0a9e5bb0"
+    },
+    "references/previous_chats/HANDOFF_DOC5.md": {
+      "bytes": 10906,
+      "sha256": "b2e05b0adfe52341487da7d5f1f1921f71eb1d0f858bcc8675bb81fd247d9016"
+    },
+    "references/official_competition/README.ipynb": {
+      "bytes": 8709,
+      "sha256": "40dab614a6b0a8841fbf5fcb95bfbfae214a222a252c3b545c2151cc048f5c91"
+    },
+    "references/official_competition/tutorial.ipynb": {
+      "bytes": 500884,
+      "sha256": "a0e1c9aced3fd196617d06dc02eb3b544833600348d917e7009ef723ac3ab3b7"
+    },
+    "references/official_competition/HomeCredit_columns_description.xlsx": {
+      "bytes": 10485,
+      "sha256": "4dcec9310a82dbd7d65a8290bad69bbac34e632494568a96281e8a779a88c25b"
+    },
+    "references/tutorials/01. Adding Features-20261102T213610Z-1-001/01. Adding Features/2026_10_30 OH.pdf": {
+      "bytes": 933121,
+      "sha256": "408faa267375d63a65e3f1108996f5eb58e5eded0251cdcf24eb18ca748bb140"
+    },
+    "references/tutorials/01. Adding Features-20261102T213610Z-1-001/01. Adding Features/extract_script.py": {
+      "bytes": 473,
+      "sha256": "2ee3bd690ea626145383a4ff2f24b523109db756bf2287108569528c076e13ad"
+    },
+    "references/tutorials/01. Adding Features-20261102T213610Z-1-001/01. Adding Features/tutorial_adding_features.ipynb": {
+      "bytes": 485960,
+      "sha256": "ce7de317a61ef86247084b7de7c8ef7185969eb47fac17b733b3e5fcd9dc9b44"
+    },
+    "references/tutorials/01. Adding Features-20261102T213610Z-1-001/01. Adding Features/video_script.txt": {
+      "bytes": 25631,
+      "sha256": "d10e9b09bcccd4156e2aaa524cad581346afb4f652350c4572eac1edf3cdfe59"
+    },
+    "references/tutorials/02. Feature Engineering-20261102T213609Z-1-001/02. Feature Engineering/extract_script.py": {
+      "bytes": 561,
+      "sha256": "eb19de95ac880c6cb1023b46d58458ab4c7cf9285694dca75fcf4a03c3d13ef1"
+    },
+    "references/tutorials/02. Feature Engineering-20261102T213609Z-1-001/02. Feature Engineering/Office_Hour_by_Minh_Feature_Engineering.pdf": {
+      "bytes": 826771,
+      "sha256": "b8dca92efc66a6fef7662c98dbe5c6996e532fcb0e2b24118bcc825a3942a624"
+    },
+    "references/tutorials/02. Feature Engineering-20261102T213609Z-1-001/02. Feature Engineering/tutorial_feature_engineering.ipynb": {
+      "bytes": 492505,
+      "sha256": "4cfeaffe42418c65e79d60e079bd32520f6a6df48310abde148bbd9d454a59ce"
+    },
+    "references/tutorials/02. Feature Engineering-20261102T213609Z-1-001/02. Feature Engineering/video_script.txt": {
+      "bytes": 41708,
+      "sha256": "48c85d790a59436c916f074141644e598cf42570211266677da203d069231542"
+    },
+    "references/tutorials/03. Hyperparameter Tuning-20261102T213606Z-1-001/03. Hyperparameter Tuning/20261101_Ibtissam.pdf": {
+      "bytes": 513244,
+      "sha256": "abd1b47edbb5bab799ef126e38ad22ee306a5a09e42f860e07b8757baa7b6373"
+    },
+    "references/tutorials/03. Hyperparameter Tuning-20261102T213606Z-1-001/03. Hyperparameter Tuning/tutorial_hyperparameter_tuning.ipynb": {
+      "bytes": 500857,
+      "sha256": "d5c21284fe1b6dbfae9e6645a4798685e134269ff76a07dda888794b6cdbc9bc"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/tutorial_model_ensembling.ipynb": {
+      "bytes": 501945,
+      "sha256": "16c5b68e0745c934788cb7dbfa784773a291e5e201ba7f7b6204bb2ec2f99f01"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/model_ensembling_advanced_oh.html": {
+      "bytes": 106120,
+      "sha256": "66bbed653c2077423899ddc921345d23717e8607915adb5a284622ad5eeccec3"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/03_validation_results.webp": {
+      "bytes": 57034,
+      "sha256": "0002496a720c4592687f1094278f7973171a9ce1626c6bea9e2211d191f11505"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/04_supervised_learning.webp": {
+      "bytes": 45006,
+      "sha256": "9b092b98e7234fd1beeb0b61988eaf5a2954763ff73afec954e4c1e558ee11c1"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/05_unsupervised_learning.webp": {
+      "bytes": 53234,
+      "sha256": "3e2c9da1fff66293b64faa5dc94750b8a1a832468aed90054770ff7ed2952111"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/06_reinforcement_learning.webp": {
+      "bytes": 46926,
+      "sha256": "fd51b511919134fb81e3b90a1dbf8e6e815c2b44336c1281212848c34d9e4911"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/07_adaboost.webp": {
+      "bytes": 105602,
+      "sha256": "2779a932abe627a01fa16f1b7c3f2d7726e41be52f1643c187469654d6f4bd07"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/08_xgboost.webp": {
+      "bytes": 117406,
+      "sha256": "d5f47a247cf45f70a0ad524197de6ebeedd6ad1ac06328eada06a140a0195a05"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/09_lightgbm.webp": {
+      "bytes": 134738,
+      "sha256": "a47154b256c742251c34ac3d2a1d9504430054936ce6112c5429926f2653c9d2"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/10_catboost.webp": {
+      "bytes": 138654,
+      "sha256": "45c56f4604cf9431889811104d05a58a70d5c213b024485379f57d206b598da2"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/11_other_ml_models.webp": {
+      "bytes": 78926,
+      "sha256": "acd86c53a89220cb816469581b9f2a68ec1261c5129354549fbdf810b4e9156e"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/12_adaboost_binary_tree.webp": {
+      "bytes": 62500,
+      "sha256": "682f4fcaac2b132bda778d5a581736580a700d49253d80aaf2808d4bdd40ea44"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/13_xgboost_binary_tree.webp": {
+      "bytes": 68470,
+      "sha256": "abe060f3516da3a66a54ce540ea75f1826442f840b160a6d326e27e330e6c44f"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/14_lightgbm_binary_tree.webp": {
+      "bytes": 57660,
+      "sha256": "56b5b6d71241ce38a16f8b7df65376be8f2f0d45c53b6c6f6b204bc76796281d"
+    },
+    "references/tutorials/04. Model Ensembling-20261102T213604Z-1-001/04. Model Ensembling/model_ensembling_DOWNLOAD-THIS-FOLDER/images/15_catboost_binary_tree.webp": {
+      "bytes": 63928,
+      "sha256": "f55edddf8dc1e97523a4aa11a0aeb203d94cf532a0a4f88ef79ce14bcb85bb4b"
+    },
+    "requirements.txt": {
+      "bytes": 115,
+      "sha256": "974f38b217f5a4a703b4ce9d37a7350604bd84e29cb4e65a7fb19a55117d2861"
+    }
+  },
+  "consolidated_duplicates": {
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age1_fold3.cbm": "baseline/models/age1_fold3.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/base_prediction.csv": "baseline/base_prediction.csv",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/requirements.txt": "baseline/requirements.txt",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age0_fold3.cbm": "baseline/models/age0_fold3.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age1_fold4.cbm": "baseline/models/age1_fold4.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/source/screen_payment_product.py": "baseline/source/screen_payment_product.py",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age2_fold4.cbm": "baseline/models/age2_fold4.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/source/screen_product_relative_context.py": "baseline/source/screen_product_relative_context.py",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age2_fold3.cbm": "baseline/models/age2_fold3.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age0_fold1.cbm": "baseline/models/age0_fold1.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/source/reproduction_pipeline.py": "baseline/source/reproduction_pipeline.py",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age2_fold1.cbm": "baseline/models/age2_fold1.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/context_fold1.cbm": "baseline/models/context_fold1.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/reproduce.py": "baseline/reproduce.py",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/evidence/three_seeds_result.json": "baseline/evidence/three_seeds_result.json",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/README.md": "baseline/README.md",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/package_manifest.json": "baseline/package_manifest.json",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/recipe.json": "baseline/recipe.json",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age1_fold5.cbm": "baseline/models/age1_fold5.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/evidence/context_campaign_config.json": "baseline/evidence/context_campaign_config.json",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/evidence/historical_category_alignment_review.md": "baseline/evidence/historical_category_alignment_review.md",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/evidence/context_final_report.json": "baseline/evidence/context_final_report.json",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/submission.csv": "baseline/submission.csv",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/context_fold3.cbm": "baseline/models/context_fold3.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age0_fold5.cbm": "baseline/models/age0_fold5.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age2_fold5.cbm": "baseline/models/age2_fold5.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/evidence/historical_code_provenance.md": "baseline/evidence/historical_code_provenance.md",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/evidence/three_seeds_replay_verification.json": "baseline/evidence/three_seeds_replay_verification.json",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/source/screen_payment_product_catboost.py": "baseline/source/screen_payment_product_catboost.py",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age0_fold4.cbm": "baseline/models/age0_fold4.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age0_fold2.cbm": "baseline/models/age0_fold2.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/evidence/historical_research.md": "baseline/evidence/historical_research.md",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age2_fold2.cbm": "baseline/models/age2_fold2.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/context_fold5.cbm": "baseline/models/context_fold5.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/context_fold2.cbm": "baseline/models/context_fold2.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age1_fold2.cbm": "baseline/models/age1_fold2.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/context_fold4.cbm": "baseline/models/context_fold4.cbm",
+    "history/Final_Competition/Latest_Results_20261107/experiments/portable_check/package/models/age1_fold1.cbm": "baseline/models/age1_fold1.cbm",
+    "history/Final_Competition/input/sample_submission.csv": "input/sample_submission.csv",
+    "history/Final_Competition/input/test.csv": "input/test.csv",
+    "history/Final_Competition/input/train.csv": "input/train.csv",
+    "history/Final_Competition/Latest_Results_20261107/release/reference_077262.zip": "history/Final_Competition/Latest_Results_20261107/release/reference_077262/",
+    "history/Final_Competition/Latest_Results_20261107/release/reference_077262.zip.sha256": "history/Final_Competition/Latest_Results_20261107/release/reference_077262/"
+  },
+  "removed_local_archives": {
+    "history/": 2388,
+    "runtime/": 10832
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "state": "complete",
+  "promotion": false,
+  "component_gate_passes": [],
+  "next": "Repeat promising component fits and reevaluate the full recipe if any pass; otherwise retain baseline."
+}

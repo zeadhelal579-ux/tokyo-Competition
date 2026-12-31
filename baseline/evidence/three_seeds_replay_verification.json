@@ -1,0 +1,8 @@
+{
+  "rows": 61500,
+  "max_difference": 1.1102230246251565e-16,
+  "max_model_difference": 0.0,
+  "input_unchanged": true,
+  "base_artifact_required": true,
+  "sha256": "5c965e67e5f9b8d057dd5300a7369ea40146c35139d10bcef4d1f6b18ec45328"
+}

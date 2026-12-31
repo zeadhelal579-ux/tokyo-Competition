@@ -1,0 +1,1620 @@
+{
+  "stable_peers": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7649935794392064,
+        "average_precision": 0.24606235014427102,
+        "log_loss": 0.24444128470631968,
+        "brier": 0.06759296369096887
+      },
+      "paired": {
+        "pooled_auc_delta": -0.0011455206933726895,
+        "fold_deltas": [
+          -0.0017583647205798858,
+          -0.0020467846336381657,
+          -0.0007833018757407162,
+          -0.0005942666629150661,
+          -0.0003444611004475018
+        ],
+        "fold_wins": 0,
+        "paired_delong_standard_error": 0.0003220022298121519,
+        "paired_delong_95_interval": [
+          -0.0017766334667460794,
+          -0.0005144079199992994
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688614177436,
+          "average_precision": 0.2508135660338074,
+          "log_loss": 0.2432937559264623,
+          "brier": 0.06736112220763069
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "clean_values": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7660742934891704,
+        "average_precision": 0.24570670910292014,
+        "log_loss": 0.2442649011146505,
+        "brier": 0.06760741119917826
+      },
+      "paired": {
+        "pooled_auc_delta": -6.48066434085737e-05,
+        "fold_deltas": [
+          -0.0003510591681417097,
+          -0.0010388810258029624,
+          0.0002900241085985744,
+          -0.00022092039343968306,
+          0.0009741072103450765
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.0002795936988465226,
+        "paired_delong_95_interval": [
+          -0.000612800223452081,
+          0.00048318693663493354
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688886478893033,
+          "average_precision": 0.2507728405823686,
+          "log_loss": 0.24329082629881874,
+          "brier": 0.06736265219345929
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "isolation": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7656629858851653,
+        "average_precision": 0.24558069751028716,
+        "log_loss": 0.2443313772161582,
+        "brier": 0.06760647496710014
+      },
+      "paired": {
+        "pooled_auc_delta": -0.00047611424741352085,
+        "fold_deltas": [
+          -0.0008924118761375333,
+          -0.0008646100694533754,
+          -0.0008022444776338844,
+          -0.00031507018234000483,
+          0.0004608063773671178
+        ],
+        "fold_wins": 1,
+        "paired_delong_standard_error": 0.00027683588599625354,
+        "paired_delong_95_interval": [
+          -0.001018702613594399,
+          6.64741187673574e-05
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688723566949232,
+          "average_precision": 0.25077282924008315,
+          "log_loss": 0.2432937299865749,
+          "brier": 0.06736286956962777
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2029": {
+      "control": {
+        "roc_auc": 0.7653449324504148,
+        "average_precision": 0.24684936694809373,
+        "log_loss": 0.2442731856284537,
+        "brier": 0.067560512894675
+      },
+      "candidate": {
+        "roc_auc": 0.7658086200417694,
+        "average_precision": 0.2479811736167835,
+        "log_loss": 0.24411712456367796,
+        "brier": 0.0675117170813378
+      },
+      "paired": {
+        "pooled_auc_delta": 0.00046368759135468485,
+        "fold_deltas": [
+          0.0004949517041064055,
+          0.0003015587294386002,
+          0.0009131299633524659,
+          0.00027231139651295866,
+          0.00035893242070483833
+        ],
+        "fold_wins": 5,
+        "paired_delong_standard_error": 0.000263430007990337,
+        "paired_delong_95_interval": [
+          -5.26257367534601e-05,
+          0.0009800009194628298
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689076358933191,
+          "average_precision": 0.2517450483441451,
+          "log_loss": 0.24321038303616377,
+          "brier": 0.06732936285084075
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7689268579028077,
+          "average_precision": 0.2517785607339559,
+          "log_loss": 0.24320471270261076,
+          "brier": 0.06732744624686808
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2027": {
+      "control": {
+        "roc_auc": 0.7654440045749936,
+        "average_precision": 0.24596670175573188,
+        "log_loss": 0.24435199948255926,
+        "brier": 0.06760185217623516
+      },
+      "candidate": {
+        "roc_auc": 0.7652121690545589,
+        "average_precision": 0.24550962352212788,
+        "log_loss": 0.2444210738777891,
+        "brier": 0.06761414884275645
+      },
+      "paired": {
+        "pooled_auc_delta": -0.00023183552043468385,
+        "fold_deltas": [
+          -0.001123669789997006,
+          -0.00032193074800590527,
+          -0.0006470829588491878,
+          0.000808727261291442,
+          0.00021895486860745716
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.0002649310053573341,
+        "paired_delong_95_interval": [
+          -0.0007510907493230325,
+          0.0002874197084536648
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7683660732114551,
+          "average_precision": 0.25125929749826337,
+          "log_loss": 0.24335778987710838,
+          "brier": 0.06735348817708518
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7683508964164195,
+          "average_precision": 0.2512440995463556,
+          "log_loss": 0.24336212814135064,
+          "brier": 0.06735423148048329
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "group_isolation": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7653493086745741,
+        "average_precision": 0.2465391069828125,
+        "log_loss": 0.2443297648741972,
+        "brier": 0.06757111648957503
+      },
+      "paired": {
+        "pooled_auc_delta": -0.0007897914580049868,
+        "fold_deltas": [
+          -0.0005405711206128982,
+          -0.0017898191382992312,
+          -0.0010123142544551378,
+          -0.0006053701540733591,
+          4.926455807896524e-05
+        ],
+        "fold_wins": 1,
+        "paired_delong_standard_error": 0.0002800903025351666,
+        "paired_delong_95_interval": [
+          -0.001338758363392826,
+          -0.00024082455261714751
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.768862021836314,
+          "average_precision": 0.2508151018365006,
+          "log_loss": 0.24329369875281046,
+          "brier": 0.06736123593655952
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2029": {
+      "control": {
+        "roc_auc": 0.7653449324504148,
+        "average_precision": 0.24684936694809373,
+        "log_loss": 0.2442731856284537,
+        "brier": 0.067560512894675
+      },
+      "candidate": {
+        "roc_auc": 0.7660116190999535,
+        "average_precision": 0.24747005492278856,
+        "log_loss": 0.24409270237648562,
+        "brier": 0.0675228387067598
+      },
+      "paired": {
+        "pooled_auc_delta": 0.0006666866495387439,
+        "fold_deltas": [
+          0.001033718277379747,
+          -0.00033205356151833065,
+          0.0011472113271608908,
+          0.0006799221661362154,
+          0.0006817037822124394
+        ],
+        "fold_wins": 4,
+        "paired_delong_standard_error": 0.0002758095643298284,
+        "paired_delong_95_interval": [
+          0.00012610983686061196,
+          0.0012072634622168758
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689076358933191,
+          "average_precision": 0.2517450483441451,
+          "log_loss": 0.24321038303616377,
+          "brier": 0.06732936285084075
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7689382552106269,
+          "average_precision": 0.2517730015125744,
+          "log_loss": 0.24320268104350815,
+          "brier": 0.06732770035036234
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2027": {
+      "control": {
+        "roc_auc": 0.7654440045749936,
+        "average_precision": 0.24596670175573188,
+        "log_loss": 0.24435199948255926,
+        "brier": 0.06760185217623516
+      },
+      "candidate": {
+        "roc_auc": 0.765319261268481,
+        "average_precision": 0.24677081110758303,
+        "log_loss": 0.24432425433184518,
+        "brier": 0.06756466266071476
+      },
+      "paired": {
+        "pooled_auc_delta": -0.00012474330651262355,
+        "fold_deltas": [
+          -0.001316698885690748,
+          0.0007067125628825721,
+          -0.001022739582074661,
+          0.001204682813487734,
+          -2.597711181961948e-05
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.00027224209091014726,
+        "paired_delong_95_interval": [
+          -0.0006583279997723766,
+          0.0004088413867471296
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7683660732114551,
+          "average_precision": 0.25125929749826337,
+          "log_loss": 0.24335778987710838,
+          "brier": 0.06735348817708518
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7683704457577288,
+          "average_precision": 0.25132313633879416,
+          "log_loss": 0.24335501835541093,
+          "brier": 0.06735147973992646
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "ocsvm": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7657574151388773,
+        "average_precision": 0.24583931213172197,
+        "log_loss": 0.2442745805756191,
+        "brier": 0.06758756073395496
+      },
+      "paired": {
+        "pooled_auc_delta": -0.00038168499370176576,
+        "fold_deltas": [
+          -0.0009737084578834709,
+          -0.00035851535438924387,
+          -0.0009195667698211896,
+          -0.00039777165116416935,
+          0.0007155774762532818
+        ],
+        "fold_wins": 1,
+        "paired_delong_standard_error": 0.00027230130085759645,
+        "paired_delong_95_interval": [
+          -0.0009153857363260458,
+          0.00015201574892251436
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688757670143698,
+          "average_precision": 0.25077318489744116,
+          "log_loss": 0.24329072450030106,
+          "brier": 0.06736173839173439
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2029": {
+      "control": {
+        "roc_auc": 0.7653449324504148,
+        "average_precision": 0.24684936694809373,
+        "log_loss": 0.2442731856284537,
+        "brier": 0.067560512894675
+      },
+      "candidate": {
+        "roc_auc": 0.7660809044885831,
+        "average_precision": 0.24772675386682605,
+        "log_loss": 0.24406447469207973,
+        "brier": 0.06752041172708889
+      },
+      "paired": {
+        "pooled_auc_delta": 0.0007359720381683732,
+        "fold_deltas": [
+          0.0016998376183248176,
+          0.0003794848602466372,
+          0.0004667374347560038,
+          0.0008044513827087929,
+          0.0003207943423783055
+        ],
+        "fold_wins": 5,
+        "paired_delong_standard_error": 0.0002924593706277845,
+        "paired_delong_95_interval": [
+          0.00016276220479668005,
+          0.0013091818715400662
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689076358933191,
+          "average_precision": 0.2517450483441451,
+          "log_loss": 0.24321038303616377,
+          "brier": 0.06732936285084075
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7689465543595418,
+          "average_precision": 0.2517865066655095,
+          "log_loss": 0.24319987163395107,
+          "brier": 0.06732732516019906
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2027": {
+      "control": {
+        "roc_auc": 0.7654440045749936,
+        "average_precision": 0.24596670175573188,
+        "log_loss": 0.24435199948255926,
+        "brier": 0.06760185217623516
+      },
+      "candidate": {
+        "roc_auc": 0.7653197049134346,
+        "average_precision": 0.2459057098441979,
+        "log_loss": 0.24440912059012454,
+        "brier": 0.06760779743429135
+      },
+      "paired": {
+        "pooled_auc_delta": -0.00012429966155898803,
+        "fold_deltas": [
+          -0.0008199426342445637,
+          0.0009227846492646519,
+          -0.0009086701760134819,
+          0.0001261499124870502,
+          0.0001114831891765311
+        ],
+        "fold_wins": 3,
+        "paired_delong_standard_error": 0.0002676713548501327,
+        "paired_delong_95_interval": [
+          -0.0006489258767582744,
+          0.0004003265536402983
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7683660732114551,
+          "average_precision": 0.25125929749826337,
+          "log_loss": 0.24335778987710838,
+          "brier": 0.06735348817708518
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7683607310825835,
+          "average_precision": 0.2512577824700857,
+          "log_loss": 0.2433610104974157,
+          "brier": 0.0673539384785218
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "autoencoder": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.76599379606621,
+        "average_precision": 0.24601296620431057,
+        "log_loss": 0.24422528461990747,
+        "brier": 0.06758390484675476
+      },
+      "paired": {
+        "pooled_auc_delta": -0.00014530406636905396,
+        "fold_deltas": [
+          0.0003005663244251,
+          -0.00042749066598457564,
+          -8.243709998712045e-05,
+          -0.00030959889684178954,
+          -0.00021648359469539358
+        ],
+        "fold_wins": 1,
+        "paired_delong_standard_error": 0.0002724059452285411,
+        "paired_delong_95_interval": [
+          -0.0006792099081915704,
+          0.00038860177545346243
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688924126649773,
+          "average_precision": 0.25079437906722657,
+          "log_loss": 0.2432872623542959,
+          "brier": 0.06736138686390183
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2029": {
+      "control": {
+        "roc_auc": 0.7653449324504148,
+        "average_precision": 0.24684936694809373,
+        "log_loss": 0.2442731856284537,
+        "brier": 0.067560512894675
+      },
+      "candidate": {
+        "roc_auc": 0.7659258912638972,
+        "average_precision": 0.24711603160938378,
+        "log_loss": 0.24412806307250606,
+        "brier": 0.06753737637618377
+      },
+      "paired": {
+        "pooled_auc_delta": 0.0005809588134823929,
+        "fold_deltas": [
+          0.0004988596410206991,
+          0.0001698127819537154,
+          0.0008899574600654825,
+          0.0018505473768267722,
+          -0.0003775301936796982
+        ],
+        "fold_wins": 4,
+        "paired_delong_standard_error": 0.00028100431951851306,
+        "paired_delong_95_interval": [
+          3.0200467725936733e-05,
+          0.001131717159238849
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689076358933191,
+          "average_precision": 0.2517450483441451,
+          "log_loss": 0.24321038303616377,
+          "brier": 0.06732936285084075
+        },
+        "candidate_blend": {
+          "roc_auc": 0.768935742295273,
+          "average_precision": 0.25177274231658064,
+          "log_loss": 0.24320367958034209,
+          "brier": 0.06732838707947877
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2027": {
+      "control": {
+        "roc_auc": 0.7654440045749936,
+        "average_precision": 0.24596670175573188,
+        "log_loss": 0.24435199948255926,
+        "brier": 0.06760185217623516
+      },
+      "candidate": {
+        "roc_auc": 0.7653977882642174,
+        "average_precision": 0.2460536560789827,
+        "log_loss": 0.2443630809892366,
+        "brier": 0.06759331861237276
+      },
+      "paired": {
+        "pooled_auc_delta": -4.621631077627093e-05,
+        "fold_deltas": [
+          -0.0013378132389592068,
+          0.0013265711560253024,
+          -0.0010994065448344248,
+          0.0009503484978974353,
+          -0.00010959812442479233
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.0002620570748370876,
+        "paired_delong_95_interval": [
+          -0.0005598387393508661,
+          0.0004674061177983243
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7683660732114551,
+          "average_precision": 0.25125929749826337,
+          "log_loss": 0.24335778987710838,
+          "brier": 0.06735348817708518
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7683613986188246,
+          "average_precision": 0.25126191885166327,
+          "log_loss": 0.24335946292789912,
+          "brier": 0.06735335629044603
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "kmeans": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7656483524977311,
+        "average_precision": 0.2457779921550713,
+        "log_loss": 0.24428892609493008,
+        "brier": 0.06759173744909384
+      },
+      "paired": {
+        "pooled_auc_delta": -0.0004907476348479545,
+        "fold_deltas": [
+          -0.0011638066008914372,
+          -0.0006907067975899794,
+          -2.218399372311275e-06,
+          0.0002792884349529512,
+          -0.0008423595750899349
+        ],
+        "fold_wins": 1,
+        "paired_delong_standard_error": 0.00027284919279327074,
+        "paired_delong_95_interval": [
+          -0.0010255222259335762,
+          4.4026956237667135e-05
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.768874177248308,
+          "average_precision": 0.2507705651201648,
+          "log_loss": 0.24329080232112113,
+          "brier": 0.06736185679567216
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2029": {
+      "control": {
+        "roc_auc": 0.7653449324504148,
+        "average_precision": 0.24684936694809373,
+        "log_loss": 0.2442731856284537,
+        "brier": 0.067560512894675
+      },
+      "candidate": {
+        "roc_auc": 0.7656888253303665,
+        "average_precision": 0.24699109249352266,
+        "log_loss": 0.24418420886582642,
+        "brier": 0.06754326777799573
+      },
+      "paired": {
+        "pooled_auc_delta": 0.00034389287995183936,
+        "fold_deltas": [
+          0.0015418075458767388,
+          -8.514193885089671e-05,
+          0.0005196112021765842,
+          0.000315552942825037,
+          -0.0006078759108769649
+        ],
+        "fold_wins": 3,
+        "paired_delong_standard_error": 0.0002828797667266625,
+        "paired_delong_95_interval": [
+          -0.00021054127478749583,
+          0.0008983270346911746
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689076358933191,
+          "average_precision": 0.2517450483441451,
+          "log_loss": 0.24321038303616377,
+          "brier": 0.06732936285084075
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7689279870136949,
+          "average_precision": 0.25176322847990024,
+          "log_loss": 0.24320436297216888,
+          "brier": 0.06732804019292635
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2027": {
+      "control": {
+        "roc_auc": 0.7654440045749936,
+        "average_precision": 0.24596670175573188,
+        "log_loss": 0.24435199948255926,
+        "brier": 0.06760185217623516
+      },
+      "candidate": {
+        "roc_auc": 0.7652325201749347,
+        "average_precision": 0.24590668047162434,
+        "log_loss": 0.24441167000378192,
+        "brier": 0.06760555306160648
+      },
+      "paired": {
+        "pooled_auc_delta": -0.0002114844000589368,
+        "fold_deltas": [
+          -0.001599173760989614,
+          0.0003228384690813213,
+          -0.000262575726729275,
+          0.0009438427256452941,
+          -0.0005036571175721649
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.00026378778491558086,
+        "paired_delong_95_interval": [
+          -0.0007284989580550592,
+          0.0003055301579371856
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7683660732114551,
+          "average_precision": 0.25125929749826337,
+          "log_loss": 0.24335778987710838,
+          "brier": 0.06735348817708518
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7683579377284505,
+          "average_precision": 0.2512611751725035,
+          "log_loss": 0.24336057559524818,
+          "brier": 0.06735362238493231
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "ext_impute": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7665332269536178,
+        "average_precision": 0.24627726530408484,
+        "log_loss": 0.2440302637890856,
+        "brier": 0.06754697073190116
+      },
+      "paired": {
+        "pooled_auc_delta": 0.00039412682103880754,
+        "fold_deltas": [
+          -0.0006886704357262907,
+          5.396918849964738e-05,
+          0.0003943118676871249,
+          0.0013483385407098147,
+          0.0007010946616987646
+        ],
+        "fold_wins": 4,
+        "paired_delong_standard_error": 0.0004041749033231596,
+        "paired_delong_95_interval": [
+          -0.0003980414329295217,
+          0.0011862950750071368
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7689674364746549,
+          "average_precision": 0.25090136995838497,
+          "log_loss": 0.2432607630634801,
+          "brier": 0.0673555688649023
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2029": {
+      "control": {
+        "roc_auc": 0.7653449324504148,
+        "average_precision": 0.24684936694809373,
+        "log_loss": 0.2442731856284537,
+        "brier": 0.067560512894675
+      },
+      "candidate": {
+        "roc_auc": 0.76708836655027,
+        "average_precision": 0.2465456827881578,
+        "log_loss": 0.24389091348754938,
+        "brier": 0.0675171481156736
+      },
+      "paired": {
+        "pooled_auc_delta": 0.0017434340998552223,
+        "fold_deltas": [
+          0.0014680050078602624,
+          0.0022937077464456612,
+          0.0017899724302382625,
+          0.002019927341328609,
+          0.0011171997170014158
+        ],
+        "fold_wins": 5,
+        "paired_delong_standard_error": 0.0004082381218504232,
+        "paired_delong_95_interval": [
+          0.0009433020839121407,
+          0.002543566115798304
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689076358933191,
+          "average_precision": 0.2517450483441451,
+          "log_loss": 0.24321038303616377,
+          "brier": 0.06732936285084075
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7690491719658643,
+          "average_precision": 0.25180302089293244,
+          "log_loss": 0.24317437713179463,
+          "brier": 0.06732321496752071
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2027": {
+      "control": {
+        "roc_auc": 0.7654440045749936,
+        "average_precision": 0.24596670175573188,
+        "log_loss": 0.24435199948255926,
+        "brier": 0.06760185217623516
+      },
+      "candidate": {
+        "roc_auc": 0.7664966021088184,
+        "average_precision": 0.24733437988372203,
+        "log_loss": 0.24398872076506897,
+        "brier": 0.06751062566994664
+      },
+      "paired": {
+        "pooled_auc_delta": 0.00105259753382478,
+        "fold_deltas": [
+          0.001329974377267007,
+          0.0011158304946942144,
+          0.00046695582640410294,
+          0.0022715604970611203,
+          -1.0793145131970938e-05
+        ],
+        "fold_wins": 4,
+        "paired_delong_standard_error": 0.00040236708484195214,
+        "paired_delong_95_interval": [
+          0.0002639725389702031,
+          0.0018412225286793568
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7683660732114551,
+          "average_precision": 0.25125929749826337,
+          "log_loss": 0.24335778987710838,
+          "brier": 0.06735348817708518
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7684730987637004,
+          "average_precision": 0.2513980297109806,
+          "log_loss": 0.24332242261133305,
+          "brier": 0.06734503506869731
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "credit_residual": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.765890173937376,
+        "average_precision": 0.24534598775057814,
+        "log_loss": 0.2442879970274901,
+        "brier": 0.06760707029447195
+      },
+      "paired": {
+        "pooled_auc_delta": -0.0002489261952029863,
+        "fold_deltas": [
+          -0.00037613892798471493,
+          -0.0010855309949979741,
+          -0.0009368426986108291,
+          0.00044223159298628634,
+          0.0006926693418033425
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.0002767550814919103,
+        "paired_delong_95_interval": [
+          -0.0007913561874655633,
+          0.00029350379705959056
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688826520162617,
+          "average_precision": 0.25075872449510894,
+          "log_loss": 0.24329079159310626,
+          "brier": 0.06736255762334104
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "ext_interactions": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7659368109063207,
+        "average_precision": 0.24630609375037932,
+        "log_loss": 0.24420326572582823,
+        "brier": 0.06757355670142635
+      },
+      "paired": {
+        "pooled_auc_delta": -0.00020228922625824248,
+        "fold_deltas": [
+          2.0263802293030153e-05,
+          -0.0007772275532643702,
+          -0.0005315997542244544,
+          -6.736807627227837e-05,
+          0.0003499438802428978
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.00042004020656086883,
+        "paired_delong_95_interval": [
+          -0.0010255529031762876,
+          0.0006209744506598027
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.768948359281913,
+          "average_precision": 0.2508929971285231,
+          "log_loss": 0.24326651892891113,
+          "brier": 0.0673560891975347
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "family_bureau": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7659563754189082,
+        "average_precision": 0.24520005384814275,
+        "log_loss": 0.24429012257048605,
+        "brier": 0.06761087694917133
+      },
+      "paired": {
+        "pooled_auc_delta": -0.00018272471367075392,
+        "fold_deltas": [
+          -0.001001305388856344,
+          -0.0012237229111328185,
+          -9.658657992084319e-05,
+          0.0004975766343189303,
+          0.0009430611134314537
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.0002987855606403062,
+        "paired_delong_95_interval": [
+          -0.0007683336516263463,
+          0.0004028842242848385
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.768891638470053,
+          "average_precision": 0.25075724042618447,
+          "log_loss": 0.243288121036961,
+          "brier": 0.06736192903501396
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "similarity": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7658977398078445,
+        "average_precision": 0.24552291787162375,
+        "log_loss": 0.24427040108074377,
+        "brier": 0.06759759757063341
+      },
+      "paired": {
+        "pooled_auc_delta": -0.00024136032473460824,
+        "fold_deltas": [
+          -0.0003643346597177466,
+          -0.0007451930423983955,
+          0.0002320928503815045,
+          -0.0001766903375627349,
+          -0.00018471335705394498
+        ],
+        "fold_wins": 1,
+        "paired_delong_standard_error": 0.00026158303345902425,
+        "paired_delong_95_interval": [
+          -0.0007540536492810176,
+          0.00027133299981180106
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688864742588984,
+          "average_precision": 0.25079058618675104,
+          "log_loss": 0.24328988461699716,
+          "brier": 0.06736199879418804
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "ablate_age": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7655601843845619,
+        "average_precision": 0.2450029668175321,
+        "log_loss": 0.2443902921486813,
+        "brier": 0.06762376512636396
+      },
+      "paired": {
+        "pooled_auc_delta": -0.0005789157480171534,
+        "fold_deltas": [
+          4.203330969110297e-05,
+          -0.001096044473277158,
+          -0.001427971032163966,
+          -0.0005461055573733331,
+          4.781627662375776e-05
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.0003199516574200645,
+        "paired_delong_95_interval": [
+          -0.0012060094733543601,
+          4.817797732005339e-05
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688648528887747,
+          "average_precision": 0.25072844691583607,
+          "log_loss": 0.2432968777832308,
+          "brier": 0.0673635829932259
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "ablate_peers": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7663755969133089,
+        "average_precision": 0.2462001681640942,
+        "log_loss": 0.24416351352066543,
+        "brier": 0.06759591473583565
+      },
+      "paired": {
+        "pooled_auc_delta": 0.0002364967807299314,
+        "fold_deltas": [
+          0.0010427640019425866,
+          -3.066718418254233e-05,
+          -0.00022246062927333554,
+          -0.00038246124720675567,
+          0.0007228073892330267
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.0003857174716922017,
+        "paired_delong_95_interval": [
+          -0.0005194955719946109,
+          0.0009924891334544736
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688978986911243,
+          "average_precision": 0.2507792471877166,
+          "log_loss": 0.24328620457982875,
+          "brier": 0.06736214005099034
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2029": {
+      "control": {
+        "roc_auc": 0.7653449324504148,
+        "average_precision": 0.24684936694809373,
+        "log_loss": 0.2442731856284537,
+        "brier": 0.067560512894675
+      },
+      "candidate": {
+        "roc_auc": 0.7663126765654907,
+        "average_precision": 0.24649928943850935,
+        "log_loss": 0.24412239116950507,
+        "brier": 0.06756117307118717
+      },
+      "paired": {
+        "pooled_auc_delta": 0.0009677441150760097,
+        "fold_deltas": [
+          -0.0002748773861804832,
+          0.0004421405947341306,
+          0.0019648351745357173,
+          0.001333384459967668,
+          0.0012843957650229276
+        ],
+        "fold_wins": 4,
+        "paired_delong_standard_error": 0.00036697647270300833,
+        "paired_delong_95_interval": [
+          0.0002484834454045869,
+          0.0016870047847474326
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689076358933191,
+          "average_precision": 0.2517450483441451,
+          "log_loss": 0.24321038303616377,
+          "brier": 0.06732936285084075
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7689413538292666,
+          "average_precision": 0.2517020960507948,
+          "log_loss": 0.243208716792123,
+          "brier": 0.06733100512376518
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2027": {
+      "control": {
+        "roc_auc": 0.7654440045749936,
+        "average_precision": 0.24596670175573188,
+        "log_loss": 0.24435199948255926,
+        "brier": 0.06760185217623516
+      },
+      "candidate": {
+        "roc_auc": 0.7653989132374832,
+        "average_precision": 0.2476643416556374,
+        "log_loss": 0.24430601955819425,
+        "brier": 0.06756019380109617
+      },
+      "paired": {
+        "pooled_auc_delta": -4.509133751042005e-05,
+        "fold_deltas": [
+          -9.836507091487423e-05,
+          0.0011397989271425546,
+          -0.0008041985081689296,
+          5.729907186746708e-05,
+          -0.00030526554677257067
+        ],
+        "fold_wins": 2,
+        "paired_delong_standard_error": 0.00035809301213853646,
+        "paired_delong_95_interval": [
+          -0.0007469407444173966,
+          0.0006567580693965566
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7683660732114551,
+          "average_precision": 0.25125929749826337,
+          "log_loss": 0.24335778987710838,
+          "brier": 0.06735348817708518
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7683566743747379,
+          "average_precision": 0.25135678013661134,
+          "log_loss": 0.2433580034960351,
+          "brier": 0.06735196988382636
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "ablate_term_index": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7655329133223807,
+        "average_precision": 0.24529671398927344,
+        "log_loss": 0.24437878772336122,
+        "brier": 0.06761763661747343
+      },
+      "paired": {
+        "pooled_auc_delta": -0.0006061868101982131,
+        "fold_deltas": [
+          -0.0003773342969232152,
+          -0.0005836761416661007,
+          -0.0015535692183823446,
+          -0.0007095544644861729,
+          6.855198889044178e-05
+        ],
+        "fold_wins": 1,
+        "paired_delong_standard_error": 0.00027517506330779185,
+        "paired_delong_95_interval": [
+          -0.0011455200237249995,
+          -6.685359667142664e-05
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7688687367359957,
+          "average_precision": 0.25076579365680035,
+          "log_loss": 0.2432952554980514,
+          "brier": 0.06736320206728093
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "ablate_product_identity": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.760185805053219,
+        "average_precision": 0.24004117399282038,
+        "log_loss": 0.24587419727643933,
+        "brier": 0.06790088270924712
+      },
+      "paired": {
+        "pooled_auc_delta": -0.005953295079359901,
+        "fold_deltas": [
+          -0.006708295543200182,
+          -0.005840208458719465,
+          -0.004901708585909215,
+          -0.006893336967370267,
+          -0.00559118251307289
+        ],
+        "fold_wins": 0,
+        "paired_delong_standard_error": 0.0006710912902919206,
+        "paired_delong_95_interval": [
+          -0.007268609838670544,
+          -0.004637980320049259
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.768849344624297,
+          "average_precision": 0.25070515144383326,
+          "log_loss": 0.24330841940370065,
+          "brier": 0.06736580492155822
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  },
+  "catboost_slow": {
+    "0": {
+      "control": {
+        "roc_auc": 0.766139100132579,
+        "average_precision": 0.2459795580976531,
+        "log_loss": 0.24420165114002496,
+        "brier": 0.06758162153206622
+      },
+      "candidate": {
+        "roc_auc": 0.7665432110338852,
+        "average_precision": 0.24547632100909056,
+        "log_loss": 0.24411808903717733,
+        "brier": 0.06757758561996878
+      },
+      "paired": {
+        "pooled_auc_delta": 0.00040411090130627826,
+        "fold_deltas": [
+          0.000618511474185568,
+          -0.00035427549265698577,
+          -0.0006886578320579595,
+          0.0007136234457181256,
+          0.0016624317077821305
+        ],
+        "fold_wins": 3,
+        "paired_delong_standard_error": 0.0002773858971217978,
+        "paired_delong_95_interval": [
+          -0.00013955546687176312,
+          0.0009477772694843196
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689004019520285,
+          "average_precision": 0.2507880507714051,
+          "log_loss": 0.24328656762007225,
+          "brier": 0.06736140877771633
+        },
+        "candidate_blend": {
+          "roc_auc": 0.768893523846172,
+          "average_precision": 0.25073132313610114,
+          "log_loss": 0.24329039490937807,
+          "brier": 0.06736305034377225
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2029": {
+      "control": {
+        "roc_auc": 0.7653449324504148,
+        "average_precision": 0.24684936694809373,
+        "log_loss": 0.2442731856284537,
+        "brier": 0.067560512894675
+      },
+      "candidate": {
+        "roc_auc": 0.766638267826832,
+        "average_precision": 0.24850749973087266,
+        "log_loss": 0.2439048697596086,
+        "brier": 0.06747872322757148
+      },
+      "paired": {
+        "pooled_auc_delta": 0.0012933353764171874,
+        "fold_deltas": [
+          0.00102507484044001,
+          0.0010636882384856827,
+          0.0013707754089716806,
+          0.0017695930411868455,
+          0.0012059241975924673
+        ],
+        "fold_wins": 5,
+        "paired_delong_standard_error": 0.00025498597486188176,
+        "paired_delong_95_interval": [
+          0.0007935720491250774,
+          0.0017930987037092973
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7689076358933191,
+          "average_precision": 0.2517450483441451,
+          "log_loss": 0.24321038303616377,
+          "brier": 0.06732936285084075
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7689438690432993,
+          "average_precision": 0.2517786778472871,
+          "log_loss": 0.24320185066185954,
+          "brier": 0.06732774848636536
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    },
+    "2027": {
+      "control": {
+        "roc_auc": 0.7654440045749936,
+        "average_precision": 0.24596670175573188,
+        "log_loss": 0.24435199948255926,
+        "brier": 0.06760185217623516
+      },
+      "candidate": {
+        "roc_auc": 0.7659262420422388,
+        "average_precision": 0.24674188882832518,
+        "log_loss": 0.24421400048864722,
+        "brier": 0.06756789567121817
+      },
+      "paired": {
+        "pooled_auc_delta": 0.000482237467245101,
+        "fold_deltas": [
+          -0.00041511485173706397,
+          0.0006824683670696441,
+          -0.00011455216654621125,
+          0.0014949712909236856,
+          0.0008243939884642337
+        ],
+        "fold_wins": 3,
+        "paired_delong_standard_error": 0.00025789459006755997,
+        "paired_delong_95_interval": [
+          -2.32266410950238e-05,
+          0.0009877015755852259
+        ],
+        "uncertainty_limit": "Descriptive paired DeLong interval on reused OOF rows; ignores dependence from overlapping training sets and historical selection. Split seeds are not independent datasets."
+      },
+      "historical_diagnostic": {
+        "weight": 0.05,
+        "control_blend": {
+          "roc_auc": 0.7683660732114551,
+          "average_precision": 0.25125929749826337,
+          "log_loss": 0.24335778987710838,
+          "brier": 0.06735348817708518
+        },
+        "candidate_blend": {
+          "roc_auc": 0.7683665154772017,
+          "average_precision": 0.25126463168009383,
+          "log_loss": 0.2433593059274929,
+          "brier": 0.06735369950948795
+        },
+        "fully_nested_stack": false
+      },
+      "promotion": false
+    }
+  }
+}

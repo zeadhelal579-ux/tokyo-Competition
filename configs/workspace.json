@@ -1,0 +1,47 @@
+{
+  "prepared_date": "2026-11-16",
+  "analysis_date": "2026-11-15",
+  "primary_metric": "roc_auc",
+  "status": "reference_ready_completed_run_reports_retained",
+  "reference": "baseline/submission.csv",
+  "reference_sha256": "5c965e67e5f9b8d057dd5300a7369ea40146c35139d10bcef4d1f6b18ec45328",
+  "public_auc_user_reported": 0.77262,
+  "reference_oof_auc": {
+    "0": 0.7688965884443699,
+    "2029": 0.7689529561792097,
+    "2027": 0.7683797383954987
+  },
+  "environment": {
+    "python": "3.11.9",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.2.0",
+      "catboost": "1.2.10",
+      "joblib": "1.6.0"
+    }
+  },
+  "paths": {
+    "input": "input",
+    "baseline": "baseline",
+    "outputs": "runs",
+    "completed_run_reports": "analysis/completed_runs"
+  },
+  "next_stage": "Start a fresh experiment with scripts/run_experiment.py when training is requested",
+  "training_executed_during_preparation": false,
+  "validation": {
+    "split_seeds": [
+      0,
+      2029,
+      2027
+    ],
+    "outer_folds": 5,
+    "inner_split_seed": 2718,
+    "inner_validation_fraction": 0.2,
+    "protocol_status": "planned; reevaluate control and candidate identically",
+    "model_seeds": "preserve explicit model seed settings for paired comparisons"
+  },
+  "training_executed_in_v8": true
+}

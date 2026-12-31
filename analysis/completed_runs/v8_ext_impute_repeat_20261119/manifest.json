@@ -1,0 +1,66 @@
+{
+  "config": {
+    "experiment_id": "v8_ext_impute_repeat_20261119",
+    "p1_run": "runs/p1_context_age_v1",
+    "split_seeds": [
+      0,
+      2029,
+      2027
+    ],
+    "outer_folds": 5,
+    "inner_seed": 2718,
+    "inner_fraction": 0.2,
+    "model_seed": 1042,
+    "iterations": 2500,
+    "patience": 150,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "device": "GPU",
+    "smoothing": 30.0,
+    "historical_blend_weight": 0.05,
+    "variants": [
+      "ext_impute"
+    ],
+    "mandatory_three_splits": [
+      "ext_impute"
+    ],
+    "decision": {
+      "primary_metric": "pooled_roc_auc",
+      "exploration": "Repeat EXT imputation with unchanged model seed and hyperparameters on all three splits. Reuse verified P1 split-0 control. Refit control on splits 2029 and 2027.",
+      "candidate_gate": "Compare repeat deltas and OOF predictions with the first campaign to assess GPU fit variability. Repeated fits use the same data and do not provide independent confirmation or remove selection exposure. Full-recipe comparison remains required before promotion.",
+      "automatic_reference_replacement": false
+    }
+  },
+  "environment": {
+    "python": "3.11.9",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "catboost": "1.2.10",
+      "joblib": "1.6.0"
+    }
+  },
+  "train_sha256": "b8dd5a61771d8eb2821972c1b7d3f2f747cc66471f4d34153036d2d9c458ecf1",
+  "sources": {
+    "scripts\\run_campaign.py": "0189c5e1336fc3d1e0e40e40214ed88b20d7ca908f0d908ce8339f349f05f6f7",
+    "src\\homecredit_v8\\__init__.py": "ab772b5749b9d7374a9cca1327f2149abb6e142f49cc772b7abdc1a530fb8d86",
+    "src\\homecredit_v8\\artifacts.py": "c04d2dc561aae26b2f4bbb11909bf66fc93a8efca8af12a9e9f18eb518417a9a",
+    "src\\homecredit_v8\\evaluation.py": "eac0cbb8535c18ca0b74010de64e4845d2b2b1539cf194d98cedffe1a7183a8a",
+    "src\\homecredit_v8\\features.py": "e6d439f266199e660fdeab2d3b1ccaaca5020dd2bad70198d77e29ca5b2726ca",
+    "src\\homecredit_v8\\training.py": "ae252fbd5e9568a1bfd5f74b6800426f5d994f3956aa7571a49e0cbf3f0c80bb",
+    "src\\homecredit_extras\\__init__.py": "443994ee72a1a0ca45d23369661fc4159ba39fea32b4ec357cea4b5d81fd18f5",
+    "src\\homecredit_extras\\augment.py": "7afc42d09ea27bd23c554ef0ca372bdccf18c58aa9524da8450c4a0cd7c21241",
+    "src\\homecredit_extras\\builder.py": "fdb705ca2b1757f7fee5c9ad966fbe2326d5f7b6ba6bf42e8747749bd6a91c8c",
+    "src\\homecredit_extras\\crossfit.py": "19b7f77f23d899fae9458fb7c9bf6cc188e429305e8b0f3d79d7671b446b06c1",
+    "src\\homecredit_extras\\detectors.py": "c34a212bd6cf5bfe42349d85cf6c54a755c6d05136d966177f2f4860a19e68f1",
+    "src\\homecredit_extras\\representation.py": "bdf672486e1931c4965a72fb0e415478f022059578c07cbe72822c4c42ff789b"
+  },
+  "p1_manifest_sha256": "5152a63631322bbc724775a60e4720adac647a37e0d3d50a0396107dc2b09f47",
+  "p1_oof": {
+    "control/split0": "58bcb361f2c97d2ce13a1c37241f3e44faecb5f69e78d7319f622bc856921209",
+    "stable_peers/split0": "2116b7c24d1a8fe3ed745674d79800534529a1cc42e96848b4856e78b9914538"
+  },
+  "test_features_used": false
+}

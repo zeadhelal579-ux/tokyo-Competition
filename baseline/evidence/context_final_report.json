@@ -1,0 +1,45 @@
+{
+  "finalist": "cb_context",
+  "weight": 0.22,
+  "promoted": true,
+  "development": {
+    "baseline_auc": 0.7685725763751694,
+    "blend_auc": 0.7687920417870369,
+    "delta": 0.00021946541186745883,
+    "fold_deltas": [
+      3.320596983802382e-05,
+      0.00046614349760321083,
+      0.00022271350381297683,
+      0.0003595301241624549,
+      -4.1184067101629473e-05
+    ],
+    "fold_wins": 4,
+    "rows": 171202,
+    "weight": 0.22
+  },
+  "confirmation": {
+    "baseline_auc": 0.7685000043359973,
+    "blend_auc": 0.7688142198970973,
+    "delta": 0.00031421556110000637,
+    "fold_deltas": [
+      0.00041982736389845066,
+      0.00022764265755903512,
+      0.00029221951937652424,
+      0.00042367979720003834,
+      0.00022618478158742406
+    ],
+    "fold_wins": 5,
+    "rows": 171202,
+    "weight": 0.22
+  },
+  "candidate_sha256": "b0ef3a8f66a2db9c2295eed7dabd800e25a1d915d4a83c3532720f738b779196",
+  "recommended_sha256": "b0ef3a8f66a2db9c2295eed7dabd800e25a1d915d4a83c3532720f738b779196",
+  "rows": 61500,
+  "source_base_sha256": "dcecfd1f58c06dca0c301803fa5232d83584a658fde8ab02da120d71783a41eb",
+  "limits": [
+    "Development selection and historical feature selection reuse labeled rows.",
+    "Early stopping uses each outer validation fold; this is not fully nested CV.",
+    "Split 2029 uses the exact fixed baseline weights and same seed counts; GPU reruns can vary.",
+    "Predictions blend a preserved historical base prediction artifact with newly saved fold models. No hidden-test accuracy known."
+  ]
+}

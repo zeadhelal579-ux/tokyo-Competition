@@ -1,0 +1,28 @@
+{
+  "experiment_id": "v8_expanded_20261116",
+  "p1_run": "runs/p1_context_age_v1",
+  "split_seeds": [0, 2029, 2027],
+  "outer_folds": 5,
+  "inner_seed": 2718,
+  "inner_fraction": 0.2,
+  "model_seed": 1042,
+  "iterations": 2500,
+  "patience": 150,
+  "learning_rate": 0.05,
+  "depth": 6,
+  "device": "GPU",
+  "smoothing": 30.0,
+  "historical_blend_weight": 0.05,
+  "variants": [
+    "stable_peers", "clean_values", "isolation", "group_isolation", "ocsvm", "autoencoder", "kmeans",
+    "ext_impute", "credit_residual", "ext_interactions", "family_bureau", "similarity",
+    "ablate_age", "ablate_peers", "ablate_term_index", "ablate_product_identity", "catboost_slow"
+  ],
+  "mandatory_three_splits": ["isolation", "group_isolation", "ocsvm", "autoencoder", "kmeans"],
+  "decision": {
+    "primary_metric": "pooled_roc_auc",
+    "exploration": "All listed hypotheses complete five folds at split 0. Five priority anomaly hypotheses complete all three splits regardless of first-split result. Other positive pooled deltas advance to both extra splits.",
+    "candidate_gate": "Positive pooled delta on all three splits and split-0 paired 95% AUC lower bound above zero. Historical selection and training-fold dependence remain. GPU repeat/full-recipe evaluation required before promotion.",
+    "automatic_reference_replacement": false
+  }
+}

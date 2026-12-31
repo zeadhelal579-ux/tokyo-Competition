@@ -1,0 +1,71 @@
+{
+  "configs": {
+    "cb_product": {
+      "family": "cb",
+      "features": "product",
+      "depth": 6,
+      "l2_leaf_reg": 5.0,
+      "weight": 0.22
+    },
+    "cb_context": {
+      "family": "cb",
+      "features": "context",
+      "depth": 6,
+      "l2_leaf_reg": 5.0,
+      "weight": 0.22
+    },
+    "cb_context_regularized": {
+      "family": "cb",
+      "features": "context",
+      "depth": 5,
+      "l2_leaf_reg": 12.0,
+      "weight": 0.22
+    },
+    "xgb_product": {
+      "family": "xgb",
+      "features": "product",
+      "weight": 0.1
+    },
+    "lgb_product": {
+      "family": "lgb",
+      "features": "product",
+      "weight": 0.1
+    }
+  },
+  "baseline_weights": {
+    "depthwise_xgb": 0.0021218347523647113,
+    "max_delta_step_xgb": 0.012147665002650564,
+    "original_catboost": 0.00016816552237007833,
+    "age_employment_relations": 0.0010851674335165852,
+    "credit_bureau_inquiries": 0.0001745513059397775,
+    "occupation_org": 0.05328445724764078,
+    "onehot32_xgb": 2.1842241644733942e-05,
+    "age_event_xgb": 0.2443294047977378,
+    "peer_xgb": 0.07278745194317222,
+    "term_identity_xgb": 0.17384597406372612,
+    "final_catboost": 0.4400334856892366
+  },
+  "baseline_seeds": "5 seeds each base/delta4, 2 cb_base, 3 each other component",
+  "screen_seed": 0,
+  "confirm_seed": 2029,
+  "screen_folds": 2,
+  "advance": 2,
+  "promotion": "positive delta >=0.0001 and >=4/5 fold gains on both splits; fixed weight per candidate",
+  "evaluation_limit": "Outer validation also selects early stopping. Historical rows and baseline weights have model-selection exposure. No independent test AUC claimed.",
+  "environment": {
+    "python": "3.11.9",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "catboost": "1.2.10",
+    "lightgbm": "4.7.0"
+  },
+  "source_hashes": {
+    "reproduction_pipeline.py": "33641c95a9fce9fe77e6938ea43f3bddce6f1d3a19befee9661a63ca18f542a9",
+    "screen_payment_product.py": "04717036d9978932646ee4e2556da7b26a993c13b1b1776123ac4bdebd6c5101",
+    "screen_payment_product_catboost.py": "bce825dda408aa33680a449b23a0eecb01d6dbae9ab36bd97f916d8add327d55",
+    "screen_product_relative_context.py": "8c947d70bfa4f5c6c08f9b5e344699bc39f79226361db93e6421fe6eac4b04f0"
+  }
+}

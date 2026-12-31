@@ -1,0 +1,12 @@
+{
+  "state": "complete",
+  "split_seeds": [
+    0
+  ],
+  "variants": [
+    "control",
+    "stable_peers"
+  ],
+  "promotion": false,
+  "source": "verified frozen snapshot"
+}
